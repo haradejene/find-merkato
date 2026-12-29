@@ -1,0 +1,87 @@
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Raw and processed audio/speech datasets (never commit large datasets)
+datasets/raw/dataset_et/*
+!datasets/raw/dataset_et/.gitkeep
+datasets/raw/fleurs/*
+!datasets/raw/fleurs/.gitkeep
+datasets/processed/speech/train/*
+!datasets/processed/speech/train/.gitkeep
+datasets/processed/speech/validation/*
+!datasets/processed/speech/validation/.gitkeep
+datasets/processed/speech/test/*
+!datasets/processed/speech/test/.gitkeep
+datasets/manifests/*
+!datasets/manifests/.gitkeep
+datasets/samples/*.wav
+datasets/samples/*.flac
+datasets/samples/*.mp3
+datasets/samples/*.ogg
+
+# Common large binary audio and dataset formats
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.arrow
+*.parquet
+*.tar.gz
+*.zip
+
+# Model checkpoints and weights
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Logs and generated reports
+logs/*
+!logs/.gitkeep
+*.log
+reports/dataset/*
+!reports/dataset/.gitkeep
+reports/model/*
+!reports/model/.gitkeep
+
+# Hugging Face local cache
+.cache/
+hf_cache/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

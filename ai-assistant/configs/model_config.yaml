@@ -1,0 +1,47 @@
+# Model configuration for Find Merkato AI Assistant
+
+intent_classifier:
+  pretrained_model_name: "xlm-roberta-base"
+  alternative_models:
+    - "bert-base-multilingual-cased"
+    - "xlm-roberta-base"
+  max_length: 128
+  dropout: 0.1
+  num_labels: 8
+  id2label:
+    0: "search_product"
+    1: "search_shop"
+    2: "get_directions"
+    3: "alternative_route"
+    4: "search_landmark"
+    5: "market_information"
+    6: "greeting"
+    7: "unknown"
+  label2id:
+    search_product: 0
+    search_shop: 1
+    get_directions: 2
+    alternative_route: 3
+    search_landmark: 4
+    market_information: 5
+    greeting: 6
+    unknown: 7
+
+asr:
+  pretrained_model_name: "openai/whisper-small"
+  alternative_models:
+    - "openai/whisper-small"
+    - "openai/whisper-medium"
+    - "facebook/wav2vec2-large-xlsr-53"
+  sampling_rate: 16000
+  language_codes:
+    am: "amharic"
+    en: "english"
+  task: "transcribe"
+
+tts:
+  provider: "placeholder"
+  supported_languages:
+    - "am"
+    - "en"
+  sampling_rate: 22050

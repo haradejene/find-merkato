@@ -1,0 +1,27 @@
+# Training and evaluation configuration for Find Merkato AI Assistant
+
+seed: 42
+
+intent_training:
+  output_dir: "checkpoints/intent_classifier"
+  best_model_dir: "checkpoints/intent_classifier/best_model"
+  logs_dir: "logs/intent_training"
+  reports_dir: "reports/model"
+  batch_size: 16
+  eval_batch_size: 32
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  num_epochs: 5
+  warmup_ratio: 0.1
+  fp16: false
+  evaluation_strategy: "epoch"
+  save_strategy: "epoch"
+  load_best_model_at_end: true
+  metric_for_best_model: "f1_macro"
+  early_stopping_patience: 2
+
+evaluation:
+  average_method: "macro"
+  zero_division: 0
+  save_confusion_matrix: true
+  per_language_breakdown: true

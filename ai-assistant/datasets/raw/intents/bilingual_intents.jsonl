@@ -1,0 +1,32 @@
+{"text": "Where can I buy berbere?", "language": "en", "intent": "search_product", "paraphrase_group": "buy_berbere"}
+{"text": "Where is berbere sold in Merkato?", "language": "en", "intent": "search_product", "paraphrase_group": "buy_berbere"}
+{"text": "በርበሬ የት መግዛት እችላለሁ?", "language": "am", "intent": "search_product", "paraphrase_group": "buy_berbere_am"}
+{"text": "ጥሩ ቡና የት ይሸጣል?", "language": "am", "intent": "search_product"}
+{"text": "I am looking for a shoe shop near Raguel Church", "language": "en", "intent": "search_shop"}
+{"text": "የጫማ ሱቅ የት አካባቢ አለ?", "language": "am", "intent": "search_shop"}
+{"text": "Find an electronics store in Merkato", "language": "en", "intent": "search_shop"}
+{"text": "የቅመማ ቅመም መደብር ፈልግልኝ", "language": "am", "intent": "search_shop"}
+{"text": "How do I get to the spice market from Anwar Mosque?", "language": "en", "intent": "get_directions", "paraphrase_group": "dir_spice"}
+{"text": "Take me to the spice section", "language": "en", "intent": "get_directions", "paraphrase_group": "dir_spice"}
+{"text": "ከአንዋር መስጊድ ወደ ቅመማ ቅመም ተራ እንዴት እሄዳለሁ?", "language": "am", "intent": "get_directions"}
+{"text": "ወደ ሸማ ተራ መንገዱን አሳየኝ", "language": "am", "intent": "get_directions"}
+{"text": "That alley is crowded, give me another way", "language": "en", "intent": "alternative_route"}
+{"text": "Is there a less busy route to Gojjam Berenda?", "language": "en", "intent": "alternative_route"}
+{"text": "ይህ መንገድ ተዘግቷል ሌላ መንገድ አሳየኝ", "language": "am", "intent": "alternative_route"}
+{"text": "በሌላ አጭር መንገድ መሄድ እችላለሁ?", "language": "am", "intent": "alternative_route"}
+{"text": "Where is Anwar Mosque?", "language": "en", "intent": "search_landmark"}
+{"text": "Show me the location of Addis Ketema Bus Station", "language": "en", "intent": "search_landmark"}
+{"text": "ቅዱስ ራጉኤል ቤተክርስቲያን የት ነው?", "language": "am", "intent": "search_landmark"}
+{"text": "አንዋር መስጊድ የት ይገኛል?", "language": "am", "intent": "search_landmark"}
+{"text": "What time does Merkato usually close?", "language": "en", "intent": "market_information"}
+{"text": "Which days are busiest in Merkato?", "language": "en", "intent": "market_information"}
+{"text": "መርካቶ ስንት ሰዓት ይዘጋል?", "language": "am", "intent": "market_information"}
+{"text": "የገበያው ዋና ቀናት የትኞቹ ናቸው?", "language": "am", "intent": "market_information"}
+{"text": "Hello, can you help me navigate Merkato?", "language": "en", "intent": "greeting"}
+{"text": "Good morning", "language": "en", "intent": "greeting"}
+{"text": "ሰላም ለመርካቶ መረጃ ትረዳኛለህ?", "language": "am", "intent": "greeting"}
+{"text": "እንደምን አደርክ", "language": "am", "intent": "greeting"}
+{"text": "Play some music for me", "language": "en", "intent": "unknown"}
+{"text": "What is the weather in London?", "language": "en", "intent": "unknown"}
+{"text": "የዛሬው የእግር ኳስ ውጤት ስንት ነው?", "language": "am", "intent": "unknown"}
+{"text": "ሙዚቃ አጫውትልኝ", "language": "am", "intent": "unknown"}

@@ -1,0 +1,73 @@
+# Dataset configuration for Find Merkato AI Assistant
+
+random_seed: 42
+
+paths:
+  raw_dir: "datasets/raw"
+  processed_dir: "datasets/processed"
+  samples_dir: "datasets/samples"
+  manifests_dir: "datasets/manifests"
+  reports_dir: "reports/dataset"
+
+speech:
+  target_sampling_rate: 16000
+  target_channels: 1
+  min_duration_sec: 0.3
+  max_duration_sec: 30.0
+  supported_formats:
+    - ".wav"
+    - ".flac"
+    - ".mp3"
+    - ".ogg"
+
+  dataset_et:
+    hf_dataset_id: "snapwre/amharic-speech"
+    revision: "v0.2.0"
+    raw_dir: "datasets/raw/dataset_et"
+    processed_dir: "datasets/processed/speech"
+    expected_splits:
+      - "train"
+      - "validation"
+      - "test"
+    preserve_official_splits: true
+    text_column: "transcription"
+    audio_column: "audio"
+    speaker_column: "speaker_id"
+    prompt_column: "prompt"
+
+  fleurs:
+    hf_dataset_id: "google/fleurs"
+    subsets:
+      amharic: "am_et"
+      english: "en_us"
+    raw_dir: "datasets/raw/fleurs"
+    processed_dir: "datasets/processed/speech"
+    text_column: "transcription"
+    raw_text_column: "raw_transcription"
+    audio_column: "audio"
+    speaker_column: "id"
+
+intents:
+  raw_file: "datasets/raw/intents/bilingual_intents.jsonl"
+  processed_dir: "datasets/processed/intents"
+  train_file: "datasets/processed/intents/train.jsonl"
+  validation_file: "datasets/processed/intents/validation.jsonl"
+  test_file: "datasets/processed/intents/test.jsonl"
+  supported_languages:
+    - "am"
+    - "en"
+  supported_intents:
+    - "search_product"
+    - "search_shop"
+    - "get_directions"
+    - "alternative_route"
+    - "search_landmark"
+    - "market_information"
+    - "greeting"
+    - "unknown"
+  split_ratios:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+  group_column: "paraphrase_group"
+  speaker_column: "speaker_id"

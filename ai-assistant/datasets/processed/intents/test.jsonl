@@ -1,0 +1,5 @@
+{"text": "Show me the location of Addis Ketema Bus Station", "language": "en", "intent": "search_landmark"}
+{"text": "ሙዚቃ አጫውትልኝ", "language": "am", "intent": "unknown"}
+{"text": "ቅዱስ ራጉኤል ቤተክርስቲያን የት ነው?", "language": "am", "intent": "search_landmark"}
+{"text": "Find an electronics store in Merkato", "language": "en", "intent": "search_shop"}
+{"text": "ይህ መንገድ ተዘግቷል ሌላ መንገድ አሳየኝ", "language": "am", "intent": "alternative_route"}

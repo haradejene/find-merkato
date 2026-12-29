@@ -1,0 +1,5 @@
+{"text": "What time does Merkato usually close?", "language": "en", "intent": "market_information"}
+{"text": "የገበያው ዋና ቀናት የትኞቹ ናቸው?", "language": "am", "intent": "market_information"}
+{"text": "አንዋር መስጊድ የት ይገኛል?", "language": "am", "intent": "search_landmark"}
+{"text": "I am looking for a shoe shop near Raguel Church", "language": "en", "intent": "search_shop"}
+{"text": "በሌላ አጭር መንገድ መሄድ እችላለሁ?", "language": "am", "intent": "alternative_route"}
